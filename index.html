@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>마인크래프트로 배우는 사회정서학습 | 부산마인크래프트교육연구회 2026 산출물</title>
+<meta name="description" content="마인크래프트 에듀케이션 기반 학생 사회정서학습(SEL) 프로그램 – 부산마인크래프트교육연구회 2026 개발 월드·수업 PPT·활동지 공유">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css">
+<style>
+:root{
+  --ground:#EEF2EC;
+  --paper:#FFFFFF;
+  --ink:#1F2B26;
+  --ink-2:#4A5A52;
+  --line:#D6DED7;
+  --self:#E2AE1C; --rel:#3570A8; --com:#3F8C4D; --mind:#7F58B0; --edge:#8E9A93;
+  --self-t:#FBF1D2; --rel-t:#E2EBF5; --com-t:#E2F0E4; --mind-t:#EEE6F7; --edge-t:#E8ECE9;
+  --r:20px;
+  --pixel:"Galmuri11","Galmuri9",ui-monospace,monospace;
+  --body:"SUIT","Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.65;word-break:keep-all}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rel);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.3;margin:0}
+h2{font-size:1.55rem;font-weight:800;letter-spacing:-.01em}
+h3{font-size:1.08rem;font-weight:700}
+p{margin:0}
+.muted{color:var(--ink-2)}
+
+/* header */
+.top{background:var(--ink);color:#fff;position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;flex-wrap:wrap}
+.brand{font-family:var(--pixel);font-size:.95rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+.top nav{display:flex;gap:2px;flex-wrap:wrap}
+.top nav a{text-decoration:none;font-size:.92rem;padding:6px 10px;border-radius:8px;color:#DDE5E0}
+.top nav a:hover{background:#ffffff1a;color:#fff}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.tile{background:var(--paper);border-radius:var(--r);padding:24px;border:1px solid var(--line);position:relative;min-width:0}
+.hero{padding:28px 0 8px}
+.t-title{grid-column:span 4;grid-row:span 2;background:var(--ink);color:#fff;border-color:var(--ink);padding:36px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;overflow:hidden}
+.t-title .kicker{font-family:var(--pixel);font-size:.88rem;color:#AFC0B6}
+.t-title h1{font-family:var(--pixel);font-weight:700;font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.22;margin-top:12px;max-width:12em}
+.t-title .lead{color:#C9D3CD;max-width:36em}
+.t-title .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.t-title .acts a{font-weight:700;text-decoration:none;padding:9px 16px;border-radius:12px;background:#fff;color:var(--ink);font-size:.94rem}
+.t-title .acts a.ghost{background:transparent;color:#fff;border:1.5px solid #ffffff66}
+.t-title .deco{position:absolute;right:-6px;bottom:-10px;display:flex;gap:4px;opacity:.95;pointer-events:none}
+.t-stat{grid-column:span 2;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:140px;overflow:hidden}
+.t-stat.s1{grid-column:span 1}
+.t-stat b{font-family:var(--pixel);font-size:clamp(1.8rem,3vw,2.4rem);line-height:1}
+.t-stat span{font-size:.92rem;color:var(--ink-2)}
+.t-stat .ic{position:absolute;right:14px;top:14px}
+.tint-self{background:var(--self-t);border-color:transparent} .tint-rel{background:var(--rel-t);border-color:transparent}
+.tint-com{background:var(--com-t);border-color:transparent} .tint-mind{background:var(--mind-t);border-color:transparent}
+.t-path{grid-column:span 6;padding:22px 24px 20px}
+.t-lesson{grid-column:span 4;display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:center;min-height:150px}
+.t-lesson .cubebox{grid-row:span 4;width:96px;height:96px;display:grid;place-items:center}
+.t-lesson .no{font-family:var(--pixel);font-size:.9rem;color:var(--ink-2)}
+.t-lesson .t{font-weight:800;font-size:1.12rem}
+.t-lesson .m{font-size:.92rem;color:var(--ink-2)}
+.path-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.path-head p{font-size:.9rem;color:var(--ink-2)}
+
+/* minecraft blocks */
+.blocks{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;align-items:end}
+.blk{appearance:none;background:none;border:0;padding:6px 0 0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;container-type:inline-size;font:inherit;color:inherit;border-radius:14px}
+.blk:hover{background:#F3F6F3}
+.blk .stage{width:100%;aspect-ratio:1/1.05;display:grid;place-items:center;position:relative}
+.blk .stage::after{content:"";position:absolute;left:22%;right:22%;bottom:4%;height:9%;border-radius:50%;background:#1F2B2626;filter:blur(2px);transition:transform .2s,opacity .2s}
+.blk .lift{transition:transform .2s ease}
+.blk:hover .lift{transform:translateY(-5%)}
+.blk[aria-pressed="true"] .lift{transform:translateY(-12%)}
+.blk[aria-pressed="true"] .stage::after{transform:scale(.75);opacity:.6}
+.blk .num{font-family:var(--pixel);font-size:.82rem;min-width:2.4em;text-align:center;padding:2px 6px;border-radius:6px;color:var(--ink-2)}
+.blk[aria-pressed="true"] .num{background:var(--ink);color:#fff}
+.mc{--s:46cqw;width:var(--s);height:var(--s);position:relative;transform-style:preserve-3d;transform:rotateX(-32deg) rotateY(45deg)}
+.mc i{position:absolute;inset:0;background-size:100% 100%;image-rendering:pixelated;image-rendering:crisp-edges;backface-visibility:hidden}
+.mc .top{transform:rotateX(90deg) translateZ(calc(var(--s)/2))}
+.mc .front{transform:translateZ(calc(var(--s)/2));filter:brightness(.8)}
+.mc .left{transform:rotateY(-90deg) translateZ(calc(var(--s)/2));filter:brightness(.64)}
+.mc .right{transform:rotateY(90deg) translateZ(calc(var(--s)/2));filter:brightness(.64)}
+.mc .back{transform:rotateY(180deg) translateZ(calc(var(--s)/2));filter:brightness(.8)}
+.mc.fixed{--s:var(--size)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:.88rem;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:14px;height:14px;background-size:100% 100%;image-rendering:pixelated;border-radius:2px}
+
+section{padding:52px 0 8px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:18px}
+.sec-head p{max-width:38em;color:var(--ink-2)}
+
+/* toolbar */
+.tools{display:grid;gap:10px;margin-bottom:14px}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.row > .lab{font-size:.85rem;font-weight:700;width:5.5em;flex:none}
+.chip{appearance:none;border:1px solid var(--line);background:#fff;font:inherit;font-size:.88rem;padding:4px 12px;border-radius:999px;cursor:pointer;color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip .dot{display:inline-block;width:9px;height:9px;margin-right:6px;background:var(--c);border-radius:2px}
+.count{font-size:.9rem;color:var(--ink-2);margin-left:auto}
+
+/* outputs bento */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;grid-auto-flow:dense}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;text-align:left;padding:0;font:inherit;color:inherit;cursor:pointer}
+.card:hover{border-color:var(--ink)}
+.card .shot{aspect-ratio:16/9;background:#dfe5e0 center/cover no-repeat;position:relative}
+.card .no{position:absolute;left:12px;top:12px;background:var(--ink);color:#fff;font-family:var(--pixel);font-size:.78rem;padding:3px 9px;border-radius:8px}
+.card .bar{display:flex;height:6px}
+.card .bar i{flex:1;background:var(--c)}
+.card .body{padding:14px 18px 18px;display:grid;gap:6px;flex:1;align-content:start}
+.card .sub{font-size:.86rem;color:var(--ink-2)}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.tag{font-size:.78rem;border:1px solid var(--line);padding:1px 9px;border-radius:999px;background:#F7F9F7}
+.tag.kind{border-color:var(--ink);background:#fff}
+.card .files{margin-top:auto;padding-top:10px;font-size:.84rem;color:var(--ink-2)}
+.card.wide{grid-column:span 2;flex-direction:row}
+.card.wide .shot{aspect-ratio:auto;flex:1;min-height:240px}
+.card.wide .bar{flex-direction:column;height:auto;width:6px}
+.card.wide .body{flex:1;padding:22px 24px}
+.card.wide h3{font-size:1.3rem}
+.card .feat{font-size:.84rem;font-weight:700;color:var(--com)}
+.empty{grid-column:1/-1;padding:40px;text-align:center;background:var(--paper);border:1px dashed var(--line);border-radius:var(--r)}
+
+/* dialog */
+dialog{border:0;padding:0;max-width:880px;width:calc(100% - 32px);max-height:calc(100% - 48px);background:var(--paper);color:var(--ink);border-radius:var(--r)}
+dialog::backdrop{background:#1F2B26b3}
+.dlg-head{position:sticky;top:0;background:var(--paper);display:flex;justify-content:space-between;gap:16px;align-items:start;padding:20px 24px 12px;border-bottom:1px solid var(--line);z-index:1}
+.dlg-head .who{font-family:var(--pixel);font-size:.85rem;color:var(--ink-2)}
+.dlg-head h3{font-size:1.4rem;margin-top:2px}
+.x{appearance:none;border:1px solid var(--line);background:#fff;font:inherit;padding:4px 12px;cursor:pointer;flex:none;border-radius:10px}
+.dlg-body{padding:20px 24px 28px;display:grid;gap:22px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.shots figure{margin:0}
+.shots img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;background:#dfe5e0;border-radius:12px}
+.shots figcaption{font-size:.82rem;color:var(--ink-2);margin-top:4px}
+.info{width:100%;border-collapse:collapse;font-size:.95rem}
+.info th{width:7em;text-align:left;vertical-align:top;padding:8px 10px;background:#F4F7F5;border-bottom:1px solid var(--line);font-weight:700}
+.info td{padding:8px 10px;border-bottom:1px solid var(--line)}
+.flow{margin:0;padding-left:1.3em}
+.flow li{margin:2px 0}
+.dl h4{margin:0 0 8px;font-size:1rem}
+.dl ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.dl li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.ext{font-family:var(--pixel);font-size:.72rem;color:#fff;padding:3px 6px;min-width:4.6em;text-align:center;flex:none;border-radius:6px}
+.ext.world{background:var(--com)} .ext.ppt{background:#C1592B} .ext.pdf{background:#A33A3A} .ext.doc{background:var(--rel)} .ext.pack{background:var(--mind)}
+.dl .nm{flex:1}
+.dl .sz{font-size:.84rem;color:var(--ink-2);white-space:nowrap}
+.btn{display:inline-block;text-decoration:none;font-size:.88rem;font-weight:700;border:1.5px solid var(--ink);padding:5px 12px;background:#fff;white-space:nowrap;border-radius:10px}
+.btn:hover{background:var(--ink);color:#fff}
+.note{font-size:.9rem;background:#FBF6E4;border-left:4px solid var(--self);padding:10px 14px;border-radius:0 10px 10px 0}
+
+/* tables in tiles */
+.tile.flush{padding:0;overflow:hidden}
+.table-scroll{overflow-x:auto}
+.prog{width:100%;border-collapse:collapse;font-size:.94rem}
+.prog th,.prog td{border-bottom:1px solid var(--line);padding:11px 14px;text-align:left;vertical-align:top}
+.prog td+td,.prog th+th{border-left:1px solid var(--line)}
+.prog thead th{background:var(--ink);color:#fff;font-weight:700;border-left-color:#ffffff22}
+.prog tbody tr:last-child td{border-bottom:0}
+.prog .stage{font-weight:800;white-space:nowrap;box-shadow:inset 6px 0 0 var(--c)}
+.prog .alt a{display:inline-block;margin:2px 6px 2px 0;font-size:.88rem}
+.tile-foot{padding:12px 16px;font-size:.88rem;color:var(--ink-2);border-top:1px solid var(--line)}
+
+.common{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.sheet{display:grid;gap:8px;align-content:start}
+.sheet .n{font-family:var(--pixel);font-size:.85rem;color:var(--ink-2)}
+.sheet .acts{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}
+
+.guide{grid-template-columns:repeat(6,minmax(0,1fr))}
+.g-steps{grid-column:span 3}
+.g-check{grid-column:span 3}
+.g-src{grid-column:span 6}
+.steps{counter-reset:s;list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2em 1fr;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.steps li:last-child{border-bottom:0}
+.steps li::before{content:counter(s);font-family:var(--pixel);font-size:1.2rem;line-height:1.3;color:var(--com)}
+.check{list-style:none;margin:8px 0 0;padding:0}
+.check li{padding:8px 0 8px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:.94rem}
+.check li:last-child{border-bottom:0}
+.check li::before{content:"";position:absolute;left:0;top:13px;width:14px;height:14px;border:2px solid var(--ink-2);border-radius:3px}
+footer{background:var(--ink);color:#C9D3CD;padding:36px 0;font-size:.9rem;margin-top:52px}
+footer p+p{margin-top:6px}
+
+@media (max-width:980px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .common{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .t-title{grid-column:span 6;grid-row:auto}
+  .t-stat,.t-stat.s1{grid-column:span 3}
+  .t-lesson{grid-column:span 6}
+}
+@media (max-width:640px){
+  .bento,.guide{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .t-title,.t-path,.t-lesson,.g-steps,.g-check,.g-src{grid-column:span 2}
+  .t-stat,.t-stat.s1{grid-column:span 1;min-height:120px}
+  .t-title{padding:26px}
+  .blocks{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:10px}
+  .grid,.common{grid-template-columns:1fr}
+  .card.wide{grid-column:auto;flex-direction:column}
+  .card.wide .shot{aspect-ratio:16/9;min-height:0;flex:none}
+  .card.wide .bar{flex-direction:row;height:6px;width:auto}
+  .shots{grid-template-columns:1fr}
+  .row > .lab{width:100%}
+  .dl li{flex-wrap:wrap}
+  .t-lesson{grid-template-columns:1fr}
+  .t-lesson .cubebox{grid-row:auto;justify-self:start;width:84px;height:84px;margin:-6px 0 4px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span data-cube="com" data-size="16"></span>부산마인크래프트교육연구회</a>
+    <nav aria-label="주요 메뉴">
+      <a href="#outputs">회원별 산출물</a>
+      <a href="#program">12차시 프로그램</a>
+      <a href="#mapping">라이브러리 매핑</a>
+      <a href="#common">공통 활동지</a>
+      <a href="#guide">이용 안내</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div class="bento">
+      <article class="tile t-title">
+        <div>
+          <p class="kicker">부산마인크래프트교육연구회 · 2026 산출물 공유</p>
+          <h1>마인크래프트로 배우는 사회정서학습</h1>
+        </div>
+        <div>
+          <p class="lead">마인크래프트 에듀케이션을 활용한 메타버스 기반 학생 사회정서학습(SEL) 프로그램을 개발하고 적용했습니다. 회원 10명이 학급에 맞춰 만든 월드, 수업 PPT, 활동지를 모두 내려받을 수 있습니다.</p>
+          <div class="acts"><a href="#outputs">회원별 산출물 보기</a><a class="ghost" id="rootLink" target="_blank" rel="noopener">드라이브 전체 폴더</a></div>
+        </div>
+      </article>
+      <article class="tile t-stat tint-com"><span class="ic" data-cube="com" data-size="34"></span><b>10명</b><span>연구회원이 만든 산출물</span></article>
+      <article class="tile t-stat tint-rel"><span class="ic" data-cube="rel" data-size="34"></span><b>8개</b><span>내려받는 월드 파일</span></article>
+
+      <article class="tile t-path" aria-labelledby="path-title">
+        <div class="path-head">
+          <h3 id="path-title">12차시 기본 경로</h3>
+          <p>블록을 누르면 차시 내용을 볼 수 있어요.</p>
+        </div>
+        <div class="blocks" id="blocks"></div>
+        <div class="legend" id="legend"></div>
+      </article>
+
+      <article class="tile t-lesson" id="lesson" aria-live="polite"></article>
+      <article class="tile t-stat s1 tint-self"><span class="ic" data-cube="self" data-size="28"></span><b>9종</b><span>수업 PPT</span></article>
+      <article class="tile t-stat s1 tint-mind"><span class="ic" data-cube="mind" data-size="28"></span><b>9종</b><span>학생 활동지</span></article>
+    </div>
+  </div>
+
+  <section id="outputs">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>회원별 산출물</h2>
+        <p>회원마다 맡은 학급의 학년과 관계 문제에 맞춰 만든 자료입니다. 카드를 누르면 수업 흐름과 내려받을 파일이 나옵니다.</p>
+      </div>
+      <div class="tile tools" role="group" aria-label="정렬과 거르기">
+        <div class="row"><span class="lab">정렬</span><span id="sortChips"></span><span class="count" id="count"></span></div>
+        <div class="row"><span class="lab">대상 학년</span><span id="gradeChips"></span></div>
+        <div class="row"><span class="lab">K-SEL 영역</span><span id="areaChips"></span></div>
+        <div class="row"><span class="lab">구분</span><span id="kindChips"></span></div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section id="program">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>통합 프로그램 12차시</h2>
+        <p>주 1회 40분(도입 5분, 마인크래프트 활동 25분, 성찰·나눔 10분). '우리 반 행복 마을' 월드 하나가 전체 경로를 관통하고, 회원이 만든 월드를 대체·심화 모듈로 골라 쓸 수 있습니다.</p>
+      </div>
+      <div class="tile flush">
+        <div class="table-scroll">
+          <table class="prog" id="progTable">
+            <thead><tr><th>단계</th><th>차시</th><th>활동</th><th>월드</th><th>K-SEL 연계</th><th>대체·심화 모듈</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="tile-foot">운영 유형: 정규 차시형(40분), 블록형(90분, 카페 오픈 프로젝트), 하루 집중형(09:00~14:00, 내 마음 마을·스마트팜 마을)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="mapping">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>라이브러리 SEL 월드와 K-SEL 매핑</h2>
+        <p>Minecraft Education 라이브러리의 SEL 월드를 K-SEL 4대 영역·6대 핵심역량, CASEL 5대 역량과 연결했습니다. 라이브러리 월드는 게임 안에서 이름으로 검색해 바로 열 수 있습니다.</p>
+      </div>
+      <div class="tile flush">
+        <div class="table-scroll">
+          <table class="prog">
+            <thead><tr><th>월드</th><th>주요 활동</th><th>K-SEL 영역</th><th>K-SEL 핵심역량</th><th>CASEL 역량</th></tr></thead>
+            <tbody id="mapBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="common">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>수업 후 공통 활동지</h2>
+        <p>모든 월드에서 함께 쓰는 활동지 4종입니다. 정리 단계(10분)나 단원 끝에 쓰며, 3학년부터 읽을 수 있는 말로 A4 한 쪽에 담았습니다. 인쇄용 PDF와 고쳐 쓸 수 있는 워드 파일을 함께 올렸습니다.</p>
+      </div>
+      <div class="common" id="commonList"></div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>이용 안내</h2>
+        <p>Minecraft Education이 설치된 컴퓨터와 학교 계정이 필요합니다.</p>
+      </div>
+      <div class="bento guide">
+        <div class="tile g-steps">
+          <h3>월드 가져오기</h3>
+          <ol class="steps">
+            <li><div>Minecraft Education을 실행하고 학교 계정으로 로그인합니다.</div></li>
+            <li><div>행동 팩(.mcpack)이 함께 있는 월드는 행동 팩 파일을 먼저 더블클릭해 가져옵니다.</div></li>
+            <li><div>내려받은 .mcworld 파일을 더블클릭하거나, 게임에서 플레이 → 가져오기로 불러옵니다.</div></li>
+            <li><div>원본 월드는 그대로 두고 복사본을 만들어 반·모둠별 수업용 월드로 씁니다.</div></li>
+            <li><div>수업이 끝나기 전 카메라 사진과 책을 외부로 저장합니다.</div></li>
+          </ol>
+        </div>
+        <div class="tile g-check tint-com">
+          <h3>수업 전 점검표</h3>
+          <ul class="check">
+            <li>Minecraft Education 로그인과 수업 계정 확인</li>
+            <li>월드 가져오기와 행동 팩 활성화</li>
+            <li>NPC가 정상 배치되어 있는지 확인</li>
+            <li>학생에게 조작 방법·역할·협의 규칙 안내</li>
+            <li>원본 월드를 복사해 반별 수업용 월드 구성</li>
+            <li>결과물 촬영·공유 시 학생 개인정보와 동의 여부 확인</li>
+          </ul>
+        </div>
+        <div class="tile g-src">
+          <h3>출처와 저작권</h3>
+          <p class="muted" style="margin-top:8px;font-size:.94rem">'우리의 연결, 괜찮을까'는 Minecraft Education 라이브러리 CyberSafe: Bad Connection?, '공감열차'는 Piki Studios의 Empathy Train을 한글화·재구성한 자료입니다. 감정빙고판은 다정다감 마음연구회 공감 활동지를 바탕으로 했습니다. 자료는 수업에 자유롭게 쓰되 출처를 밝혀 주세요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>2026 부산마인크래프트교육연구회 · 연구 주제: 마인크래프트 에듀케이션을 활용한 메타버스 기반 학생 사회정서학습(SEL) 프로그램 개발 및 적용</p>
+    <p>학생 개인정보 보호를 위해 학생 사진과 이름은 싣지 않았습니다.</p>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <div class="dlg-head">
+    <div><div class="who" id="dlgWho"></div><h3 id="dlgTitle"></h3></div>
+    <button class="x" id="dlgClose" type="button">닫기</button>
+  </div>
+  <div class="dlg-body" id="dlgBody"></div>
+</dialog>
+
+<script>
+/* ===== 사이트 데이터 (설정 파일 없이 이 파일 안에서 관리) ===== */
+const AREA = {self:{n:"자기",c:"var(--self)"}, rel:{n:"관계",c:"var(--rel)"}, com:{n:"공동체",c:"var(--com)"}, mind:{n:"마음건강",c:"var(--mind)"}};
+const GRADES = ["3학년","4학년","5학년","6학년","중학생"];
+const KINDS = {lib:"라이브러리 한글화", own:"자체 월드", build:"건축 수업"};
+
+const MEMBERS = [
+ {id:"m01", no:1, title:"우리의 연결, 괜찮을까", en:"CyberSafe: Bad Connection?", grades:["3학년"], target:"초등 3학년", kind:"lib",
+  areas:["rel","com"], comp:"관계관리, 공동체 가치의 인식 및 관리", run:"수업 PPT + 학생 활동지",
+  goal:"온라인 상호작용 유형을 구분하고 위험 신호를 찾아, 나와 친구를 보호하는 선택을 한다.",
+  flow:["낯선 플레이어의 메시지(\"무료 VIP 스킨을 줄게\") 보고 이야기하기","핵심 어휘 익히기: 조종, 보고(신고), 경계, 디지털 발자국","민감한 장면 안내 후 게임 시작, 언제든 멈출 수 있다는 약속","1막 개인 정보와 '일시 중지하기' 관계 평가 질문","2막 괴롭힘과 신고 돌아보기","3막 위험한 온라인 플레이어 알아보기 토의","성찰 질문, 짝 토의, 수료증 받기"],
+  note:"월드는 Minecraft Education 라이브러리에서 'Bad Connection'을 검색해 엽니다. 원본 월드는 재배포하지 않고 한글화 수업 자료만 올렸습니다.",
+  shots:["실제 월드 장면","한글화한 수업 PPT"],
+  files:[["01_우리의연결괜찮을까_수업PPT.pptx","수업 PPT (32장)",6459842],["01_우리의연결괜찮을까_학생활동지.pdf","학생 활동지 – 디지털 시민 가이드 (2쪽)",1331015]]},
+ {id:"m02", no:2, cover:2, title:"우리 가족 안전기지 만들기", grades:["3학년"], target:"초등 3학년", kind:"own",
+  areas:["mind","self"], comp:"정신건강 인식 및 관리, 자기관리", run:"차시형",
+  goal:"마음이 편안해지는 장소를 오감으로 탐색하고, 마음이 불편할 때 떠올릴 나만의 안전기지를 만든다.",
+  flow:["안전기지 생각하기: 누구와, 어디에서 편안한가","다섯 장소 탐험: 숲속 오두막, 바닷가 집, 따뜻한 거실, 꽃밭 정원, 비 오는 작은 집","오감 탐험 기록지 쓰기","나의 안전기지 건축","친구의 안전기지 구경","마음 속 안전기지 여행: 떠올리기, 느끼기, 숨쉬기, 도움 청하기","오늘의 마음 한 마디"],
+  shots:["수업용 PPT 슬라이드","학생이 만든 나의 안전기지"],
+  files:[["02_우리가족안전기지만들기_월드.mcworld","월드 파일",123235],["02_우리가족안전기지만들기_수업PPT.pptx","수업 PPT (19장)",20388219],["02_우리가족안전기지만들기_오감탐험기록지.pdf","오감 탐험 기록지",38457]]},
+ {id:"m03", no:3, title:"마음을 잇는 도시", grades:["4학년"], target:"초등 4학년", kind:"own",
+  areas:["self","rel"], comp:"자기인식, 자기관리, 관계인식, 관계관리", run:"40분 × 5차시",
+  goal:"도시의 문제를 공간이 아닌 사람과 관계의 문제로 탐구하고 친구들과 함께 공간을 개선한다.",
+  flow:["1차시 감정 정원: 내 감정 알아차리기","2차시 마음 학교: 감정은 인정하고 행동은 선택하기","3차시 갈등 놀이터: 어린이·어르신·자동차 이용 주민의 서로 다른 요구 조사","4차시 주민 협의회: 설계안 3종을 시험하고 기준을 세워 해결책 고르기","5차시 도시 전체: 학생 건축 구역에서 시설 개선, 성찰 NPC 대화"],
+  note:"행동 팩(V9)을 먼저 가져온 뒤 월드를 여세요. 설치 순서와 문제 해결 방법은 교사용 설치·운영 안내서에 있습니다.",
+  shots:["감정 정원과 갈등 놀이터","주민 협의회 NPC 대화와 선택 화면"],
+  files:[["03_마음을잇는도시_월드.mcworld","월드 파일",121276],["03_마음을잇는도시_행동팩_V9.mcpack","통합 행동 팩 V9",12141],["03_마음을잇는도시_5차시수업PPT.pptx","5차시 수업 PPT",60801],["03_마음을잇는도시_학생탐험활동지.pdf","학생 탐험활동지 (인쇄용)",111872],["03_마음을잇는도시_학생탐험활동지.docx","학생 탐험활동지 (고쳐 쓰기용)",38242],["03_마음을잇는도시_교사용설치운영안내서.pdf","교사용 설치·운영 안내서 (인쇄용)",594605],["03_마음을잇는도시_교사용설치운영안내서.docx","교사용 설치·운영 안내서 (고쳐 쓰기용)",1918387]]},
+ {id:"m04", no:4, title:"내 마음을 담은 특별한 공간", grades:["4학년"], target:"초등 4학년", kind:"build",
+  areas:["self","rel"], comp:"자기인식, 관계인식(다름 존중)", run:"5차시 월드 건축형 수업",
+  goal:"나를 탐색하여 내 마음을 담은 공간을 만들고, 친구의 공간을 보며 서로의 다름을 존중한다.",
+  flow:["1차시 나를 알아보기: 감정 몸짓 퀴즈, 좋아하는 색·자주 느끼는 감정·소중한 것 3가지","2차시 공간 상상과 설계도, 모둠 미니 발표","3차시 마인크래프트 건축","4차시 다름 갤러리 투어","5차시 나의 공간 가이드북 만들기"],
+  note:"따로 만든 월드 없이 새 월드에서 건축하는 수업입니다. 수업 PPT 용량이 커서 내려받는 데 시간이 걸릴 수 있습니다.",
+  shots:["수업 PPT 표지","수업 PPT – 숲속 집 설계도 예시"],
+  files:[["04_내마음을담은특별한공간_수업PPT.pptx","수업 PPT (29장)",48560030],["04_내마음을담은특별한공간_학생활동지.pdf","학생 활동지 (5쪽)",1254685]]},
+ {id:"m05", no:5, title:"공감열차", en:"Empathy Train", grades:["4학년","5학년","6학년"], target:"초등 4~6학년", kind:"lib",
+  areas:["rel"], comp:"관계인식", run:"1부 교실 + 2부 월드",
+  goal:"친구의 감정을 해석하고 알맞은 공감 표현을 한다.",
+  flow:["1부(교실) 감정 빙고 → 공감 알기 → 감정 사진관 → 감정 릴레이","2부(월드) 열차를 타고 터널 속 일곱 가지 공감 질문 만나기","비밀의 별 6개 찾기","짝의 마음을 7가지 방 테마 중 하나에 디오라마로 표현","작품 소개와 나눔"],
+  note:"Piki Studios의 Empathy Train 월드의 안내자·건축가 NPC 대화를 한글화한 월드입니다.",
+  shots:["열차 터널 속 공감 질문 장면","열차 터널 속 감정 표현"],
+  files:[["05_공감열차_한글화월드.mcworld","한글화 월드 파일",1903464],["05_공감열차_수업PPT.pptx","수업 PPT (34장)",14079533],["05_공감열차_감정빙고판.pdf","감정빙고판 활동지",595642]]},
+ {id:"m06", no:6, title:"내 마음 마을", grades:["5학년","6학년"], target:"초등 5~6학년", kind:"own",
+  areas:["self","rel","mind"], comp:"자기인식, 관계인식, 정신건강 인식 및 관리", run:"하루 집중형(09:00~14:00), 4인 모둠",
+  goal:"감정을 색과 표정으로 표현하고 친구에게 공감을 전하며, 힘든 감정을 돌보는 방법을 공간으로 만든다.",
+  flow:["출발 광장: 아바타 꾸미기, 5색 감정 기둥에서 오늘의 감정색 고르기","미션 1 내 마음 거울: 8×8 캔버스 바탕은 에이전트 반복 코딩, 표정은 직접 그리기","미션 2 공감 다리와 마음 우체통: 다리 잇기, 친구에게 위로 선물 보내기","미션 3 감정 치유 아지트: 감정 상황별 쉼터와 처방전 표지판","모둠별 5분 월드 투어 발표와 성찰"],
+  note:"채팅 이동 명령어(story, m1~m3)와 미션 정답 코드, 현장 문제 해결 Q&A가 활동 안내 PPT에 있습니다.",
+  shots:["5색 감정 기둥이 있는 출발 광장","학생이 만든 8×8 마음 거울"],
+  files:[["06_내마음마을_월드.mcworld","월드 파일",97623],["06_내마음마을_활동안내PPT.pptx","활동 안내 PPT (20장)",80182]]},
+ {id:"m07", no:7, title:"우리 반 행복 마을", grades:["6학년"], target:"초등 6학년", kind:"own",
+  areas:["self","rel","com","mind"], comp:"K-SEL 4대 영역 전체", run:"40분 × 12차시 (통합 프로그램 관통 월드)",
+  goal:"하나의 월드를 '나 → 우리 → 공동체 → 돌봄' 순서로 키우며 K-SEL 영역을 차례로 경험한다.",
+  flow:["3차시 나의 감정 방(개인 집) 짓기","7차시 4~5명 모둠별 공공시설 착공, NPC 중재자가 나-전달법·타협·경청 안내","10차시 마을 완성과 투어, 칠판에 상호 피드백 기록","11차시 마음 쉼터 증축: 도움을 요청하는 말, 도움 받을 곳"],
+  note:"12차시 전체 운영안은 아래 '통합 프로그램 12차시'에 있습니다.",
+  shots:["모둠별로 지은 공공시설과 마을 전경","NPC 안내를 통한 감정 설명"],
+  files:[["07_우리반행복마을_월드.mcworld","월드 파일",114009]]},
+ {id:"m08", no:8, title:"빛누리월드", grades:["6학년"], target:"초등 6학년", kind:"own",
+  areas:["com","mind","rel"], comp:"공동체 가치의 인식 및 관리, 정신건강 인식 및 관리, 관계관리", run:"40분, 연속 수업 중 5차시",
+  goal:"마을의 전자담배 문제에 맞는 해결 방법을 고르고, 모둠이 협력하여 건강한 마을을 되찾는다.",
+  flow:["마음의 정원에서 변화 전 모습 촬영","정원 도서관에서 전자담배·감정 관리 책 읽기","단속(경찰관)·지원(건강 전문가)·재건(건축가) 세 미션 수행과 재건 기부","광장 집결, 모둠 준비 확인","최종 버튼으로 함께 정원 바꾸기","변화 전후 사진 비교와 책과 깃펜 기록 토의"],
+  note:"교안 PPT에 교사용 운영·문제 해결 안내와 초기화 메뉴 사용법이 들어 있습니다.",
+  shots:["시작 전 NPC를 통한 대화","마을의 모습"],
+  files:[["08_빛누리월드_월드.mcworld","월드 파일",4134478],["08_빛누리월드_교안PPT.pptx","교안 PPT (45장)",7234332]]},
+ {id:"m09", no:9, title:"스마트팜 마을", grades:["3학년","4학년","5학년","6학년"], target:"초등 3~6학년 혼합", kind:"own",
+  areas:["rel"], comp:"관계인식, 관계관리", run:"하루 집중형(09:00~14:00), 3~4인 팀",
+  goal:"허리가 아픈 농장 할머니의 어려움에 공감하고, 팀이 역할을 나누어 코딩으로 스마트팜 마을을 완성한다.",
+  flow:["출발 광장: 기분 칸, 팀 약속","코드 준비와 go 연습(순차)","미션 1 밭 갈기(farm, 반복)","미션 2 비닐하우스 벽 세우기(wall, 반복)","자유 건축","팀별 5분 발표"],
+  note:"혼합 학년 팀에서 저학년도 밭 한 줄, 기둥 4개처럼 몫을 맡고, 고학년은 반복 안의 반복·조건 구조에 도전합니다.",
+  shots:["문제 상황에 대한 감정 표시","비닐하우스 미션 모습"],
+  files:[["09_스마트팜마을_월드.mcworld","월드 파일",51016],["09_스마트팜마을_활동안내PPT.pptx","활동 안내 PPT (21장)",365545]]},
+ {id:"m10", no:10, title:"벚꽃마을 카페 오픈 프로젝트", grades:["중학생"], target:"중학생", kind:"own",
+  areas:["rel","com"], comp:"관계관리, 공동체 가치의 인식 및 관리", run:"90분(45분 × 2차시), 3~4인 협동",
+  goal:"모둠원이 맡은 역할을 책임 있게 수행하고 NPC 대화와 단서로 5단계 미션을 해결하며 재료와 벚꽃코인을 관리한다.",
+  flow:["1차시 카페 오픈: 월드 탐색·역할 나누기(10분) → 재료 수집·제빵(25분) → 주문 전달·정리(10분)","2차시 벚꽃축제: 카페 꾸미기(15분) → 축제 퀴즈(10분) → 사진·기록·공유(20분)","활동 전후 같은 방향에서 찍은 사진 비교하며 팀의 변화 돌아보기"],
+  shots:["카페와 재료 수집·제빵 미션 장면","미션 안내 NPC"],
+  files:[["10_벚꽃마을카페오픈_월드.mcworld","월드 파일",4309646],["10_벚꽃마을카페오픈_교안PPT.pptx","교안 PPT (29장)",152833]]},
+];
+
+const LESSONS = [
+ {n:1, st:"open", stage:"열기", act:"사회정서역량 만나기, 미래의 나 짓기(사전 진단, 기본 조작)", world:"Inspiration Island", ksel:"마음건강"},
+ {n:2, st:"self", stage:"나를 알아요", act:"같은 상황, 다양한 감정 탐험(감정 몬스터, 감정 빙고, 신체 반응)", world:"Reflect World", ksel:"자기인식"},
+ {n:3, st:"self", stage:"나를 알아요", act:"행복 마을에 나의 감정 방 짓기", world:"행복 마을", ksel:"자기인식 적용"},
+ {n:4, st:"self", stage:"나를 알아요", act:"마음챙김 기사의 조절 퀘스트(수업 중 2개 + 선택 활동)", world:"The Mindful Knight", ksel:"자기관리"},
+ {n:5, st:"rel", stage:"우리가 돼요", act:"친구 마음 읽고 공감하기", world:"Empathy Education", ksel:"관계인식"},
+ {n:6, st:"rel", stage:"우리가 돼요", act:"함께 상상하고 협력하기", world:"Welcome to the Community", ksel:"관계관리"},
+ {n:7, st:"rel", stage:"우리가 돼요", act:"행복 마을 공공시설 착공(NPC 중재자: 나-전달법, 타협, 경청)", world:"행복 마을", ksel:"갈등 해결"},
+ {n:8, st:"rel", stage:"우리가 돼요", act:"온라인에서도 좋은 친구(사이버폭력 예방)", world:"Digital Citizenship", ksel:"관계·공동체"},
+ {n:9, st:"com", stage:"함께 지켜요", act:"우리 반이 지킬 가치 찾기, 마을 규칙 정하기", world:"The Mystery of the Budokan", ksel:"공동체"},
+ {n:10, st:"com", stage:"함께 지켜요", act:"행복 마을 완성과 마을 투어(칠판 상호 피드백)", world:"행복 마을", ksel:"공동체 적용"},
+ {n:11, st:"mind", stage:"마음을 돌봐요", act:"마을에 마음 쉼터 증축(도움 요청하는 말, 도움 받을 곳)", world:"행복 마을", ksel:"마음건강"},
+ {n:12, st:"close", stage:"닫기", act:"성장 전시회, 사후 진단", world:"전 월드 종합", ksel:"정리"},
+];
+/* 단계별 대체·심화 모듈: [회원 id, 설명] */
+const ALT = {
+ open:[], close:[],
+ self:[["m04","내 마음을 담은 특별한 공간(4학년)"],["m06","내 마음 마을 미션 1(5~6학년)"],["m03","마음을 잇는 도시 1~2차시(4학년)"]],
+ rel:[["m05","공감열차(5차시 대체, 4~6학년)"],["m03","마음을 잇는 도시 3차시(4학년)"],["m01","우리의 연결, 괜찮을까(8차시 대체, 3학년)"],["m10","카페 오픈 프로젝트(중학생 확장)"]],
+ com:[["m08","빛누리월드(6학년)"],["m09","스마트팜 마을(3~6학년)"],["m03","마음을 잇는 도시 4~5차시(4학년)"]],
+ mind:[["m02","우리 가족 안전기지(3학년)"],["m06","내 마음 마을 미션 3 치유 아지트(5~6학년)"]],
+};
+const STCOLOR = {open:"var(--edge)",close:"var(--edge)",self:"var(--self)",rel:"var(--rel)",com:"var(--com)",mind:"var(--mind)"};
+
+const MAPPING = [
+ ["Reflect World","감정 몬스터 탐색, 감정 어휘와 정서 인식","자기","자기인식","자기인식"],
+ ["Inspiration Island","자신의 가치·강점·꿈을 건축으로 표현","자기","자기인식","자기인식"],
+ ["The Mindful Knight","집중의 탑, 현재의 연못, 감정의 평원, 용의 은신처 4단계 마음챙김 퀘스트","자기·마음건강","자기관리","자기관리"],
+ ["Empathy Train","열차를 타고 정거장 디오라마를 보며 공감 질문 탐색","관계","관계인식","사회적 인식"],
+ ["Welcome to the Community","모둠 공동 건축과 역할 분담, 갈등 해결","관계","관계관리","관계 기술"],
+ ["CyberSafe: Bad Connection","온라인 위험 신호 찾기, 신고와 경계 지키기","관계·공동체","관계관리","관계 기술, 책임 있는 의사결정"],
+ ["Digital Citizenship","그리핑·트롤링·표절·온라인 예절 상황 체험","공동체","공동체 가치의 인식 및 관리","책임 있는 의사결정"],
+ ["The Mystery of the Budokan","유도의 8대 가치(용기·우정·자기 절제 등)를 바탕으로 한 퀘스트","공동체","공동체 가치의 인식 및 관리","사회적 인식, 책임 있는 의사결정"],
+];
+
+const COMMON = [
+ ["①","활동 성찰 일지","오늘 한 활동, 기억에 남는 장면, 그때의 마음, 새로 알게 된 점, 생활 속 실천","공통활동지1_활동성찰일지"],
+ ["②","또래 피드백 양식","칭찬해요·궁금해요·제안해요(나-전달법 문장틀), 받은 피드백에 대한 생각","공통활동지2_또래피드백양식"],
+ ["③","감정 변화 그래프","활동 시작·중간·끝의 감정 온도와 감정 단어, 바뀐 까닭, 마음 다스리기","공통활동지3_감정변화그래프"],
+ ["④","SEL 역량 자기평가 체크리스트","K-SEL 6대 핵심역량별 2문항(12문항), 자란 역량과 키우고 싶은 역량","공통활동지4_SEL역량자기평가체크리스트"],
+];
+
+/* 구글 드라이브 파일 ID (파일을 바꿀 때는 드라이브에서 '새 버전 업로드'를 쓰면 ID가 그대로 유지됩니다) */
+const DRIVE = {
+ "01_우리의연결괜찮을까_수업PPT.pptx": "13XtZgPamQVsUpkSiFrV3mcss09IRgnyD",
+ "01_우리의연결괜찮을까_학생활동지.pdf": "1qn9swFgsDdcs8St5cx3r25YQcBh2Jgjv",
+ "02_우리가족안전기지만들기_월드.mcworld": "1SfVAf22vaUGZmaUeo4NXG_AE25DuUfDK",
+ "02_우리가족안전기지만들기_수업PPT.pptx": "1nG4XY-HCQ5DMuCqVL-kuc-_U4PWoGV9X",
+ "02_우리가족안전기지만들기_오감탐험기록지.pdf": "13QXvDh9wY0x_dS95tgUkvnOk8r9CVNHi",
+ "03_마음을잇는도시_월드.mcworld": "13OHIN7bhhmY6svf7O_fGD8SHI_Gx-6TO",
+ "03_마음을잇는도시_행동팩_V9.mcpack": "1I6g7Eo5gyTNF9eCsMMT6IYKk1pKecH1t",
+ "03_마음을잇는도시_5차시수업PPT.pptx": "1AME1805m9xkBLtwJKkZAl7N9VmxmSzqd",
+ "03_마음을잇는도시_학생탐험활동지.pdf": "1t-fI9f_GmWBsaTz2HUmAawI4zXNmB4pL",
+ "03_마음을잇는도시_학생탐험활동지.docx": "1eLWsxxACOQt0DQB2Ih0Kn7MLoynhbvIm",
+ "03_마음을잇는도시_교사용설치운영안내서.pdf": "1-DDhvj-pxJ0LEyDUPolhoHgCU1Lz-oYh",
+ "03_마음을잇는도시_교사용설치운영안내서.docx": "1tcsHyppYpr3Yk_wFfquYbuFMnR6eA1eV",
+ "04_내마음을담은특별한공간_수업PPT.pptx": "1Uo8U5zG2ib1W78qJ9DC5ZC-uD7ITY8qi",
+ "04_내마음을담은특별한공간_학생활동지.pdf": "15R_p3Vp_IHINBZmYa3QL_8CmXMUJ3-sf",
+ "05_공감열차_한글화월드.mcworld": "10kjL76ke4LPFkl3BTf3imtCTTKbuPmmx",
+ "05_공감열차_수업PPT.pptx": "1GO1EgmdSJmlEfn89KqdsP2BbJ7QrRMIF",
+ "05_공감열차_감정빙고판.pdf": "1mGV5SplTawpRPxYdlctKRh7Y_aNcCgCH",
+ "06_내마음마을_월드.mcworld": "167tHfQiIe8qBcfPt7eA9DAZ2DfMe3GuU",
+ "06_내마음마을_활동안내PPT.pptx": "1IslEdwZxXQP_XDPhYDW8ymvqRAABlqWM",
+ "07_우리반행복마을_월드.mcworld": "1qJagRgzFXLCq--cZS4dxfBCBvBFxko0i",
+ "08_빛누리월드_월드.mcworld": "1-KKarJxjCLk6NtSOs0gVKgruD98YVjfE",
+ "08_빛누리월드_교안PPT.pptx": "168H9RAW7a5EDjm7C5SiYel4GIZTRYk9C",
+ "09_스마트팜마을_월드.mcworld": "18_sFzLw-qfLzQRvVw0QLjFuPdRVHW91w",
+ "09_스마트팜마을_활동안내PPT.pptx": "1ONfSSpGC5w1aSm1THoop1WI_s4W58lN4",
+ "10_벚꽃마을카페오픈_월드.mcworld": "15yJV0zycrG3JEedrBLAnMCx7BhKXPXjx",
+ "10_벚꽃마을카페오픈_교안PPT.pptx": "17u0MtIDe5AjE8Ec2OVIZGAp2msu6Fcil",
+ "공통활동지1_활동성찰일지.pdf": "1IsxbxLpHkB1Csqd1PWDuNueJ93lm2kHi",
+ "공통활동지1_활동성찰일지.docx": "1VcUXBim971d7VXisNSrdYLIgew_dovpx",
+ "공통활동지2_또래피드백양식.pdf": "1qzcWaoETd5-w09bXD-rqt9Op8pj4XWBd",
+ "공통활동지2_또래피드백양식.docx": "1TzUcVqce0Fi_Pjc5zQMKm2Lk0OyVVGHm",
+ "공통활동지3_감정변화그래프.pdf": "1HGTgvNj-i6PLptnRuFvx9yvWDjUdOUgQ",
+ "공통활동지3_감정변화그래프.docx": "1b2qH5hyvaPCWxV6Acj5ahxCXz-WtF-Ho",
+ "공통활동지4_SEL역량자기평가체크리스트.pdf": "1TTZshI6N-URo0UU2RCfmVsaRcNIYwm6a",
+ "공통활동지4_SEL역량자기평가체크리스트.docx": "1d_0wPV4kh_YPXgeUZZg-lO_Rdhb-f163"
+};
+const FOLDER = {
+ "root": "1VZxFty_7sX8j78Y-EE3JQLyqh9Gr_8Bl",
+ "m01": "16c8WTuLSjygI-ueidWUzoXT6bV90xmSe",
+ "m02": "1zOch-18tFSLgNfqZ25gKKT_XiwpWJLUx",
+ "m03": "1EpbZc4SCSCx6paaMwNtsGGBxh9G2-nQ1",
+ "m04": "1lt35HYY-9czhsr6N-ljJQMNjU89GYCiB",
+ "m05": "1qxQA9X0MeEr6Lme6p0-jf6jEz9TliwOz",
+ "m06": "1DvAk3204ltDvc3x55rDA54304MAJpBNg",
+ "m07": "1vtHUDD97d_WE4mQD9N3PgiQp4fNBk4fV",
+ "m08": "1xpwFHip3X4xSOgI5ytwCl6BcEp-k7xoP",
+ "m09": "17fpG5AUNmy4qKXdaOtDd7POgmF8EAZsI",
+ "m10": "1HyFb92IpMH6fWzAUlEoPu5od5eiBVc13",
+ "common": "1wrNkhtJcO8LdrAYZf36TqgNC_eG7tfMS"
+};
+
+/* ===== 화면 ===== */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dl = f => "https://drive.google.com/uc?export=download&id=" + DRIVE[f];
+const view = f => "https://drive.google.com/file/d/" + DRIVE[f] + "/view";
+const folder = k => "https://drive.google.com/drive/folders/" + FOLDER[k];
+const canView = f => /\.(pdf|pptx|docx)$/.test(f);
+const size = b => b >= 1048576 ? (b/1048576).toFixed(1) + "MB" : Math.max(1, Math.round(b/1024)) + "KB";
+const extOf = f => {const e=f.split(".").pop(); return {mcworld:["world","월드"],mcpack:["pack","행동 팩"],pptx:["ppt","PPT"],pdf:["pdf","PDF"],docx:["doc","워드"]}[e]||["doc",e];};
+const memNo = m => "회원 " + String(m.no).padStart(2,"0");
+
+/* 마인크래프트 블록: 16×16 픽셀 질감을 그려 3D 정육면체로 표시 */
+const BLOCK = {open:"stone", close:"stone", self:"gold", rel:"lapis", com:"grass", mind:"amethyst"};
+const TEX = (() => {
+  const cache = {};
+  function rng(seed){ return () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296; }
+  function make(draw, seed){
+    const c = document.createElement("canvas"); c.width = c.height = 16;
+    const x = c.getContext("2d"), r = rng(seed);
+    const px = (i, j, col) => { x.fillStyle = col; x.fillRect(i, j, 1, 1); };
+    const pick = a => a[Math.floor(r() * a.length)];
+    draw(px, pick, r); return c.toDataURL();
+  }
+  const SPEC = {
+    stone:{all:(px,pick,r)=>{for(let j=0;j<16;j++)for(let i=0;i<16;i++)px(i,j,pick(["#7f7f7f","#868686","#7a7a7a","#8f8f8f","#747474","#7f7f7f","#969696","#6d6d6d"]));}},
+    gold:{all:(px,pick)=>{for(let j=0;j<16;j++)for(let i=0;i<16;i++){let c=pick(["#F7D23A","#FADF55","#F2C62B","#FCE772","#F5CC33"]);
+      if(i===0||j===0)c="#FFF4A8"; if(i===15||j===15)c="#D8A01A"; if((i===1||j===1)&&i<15&&j<15)c="#FFEC86"; px(i,j,c);}}},
+    lapis:{all:(px,pick,r)=>{for(let j=0;j<16;j++)for(let i=0;i<16;i++){let c=pick(["#1E46A3","#2350B3","#1A3D91","#2A5BC2","#1E46A3"]);
+      if(r()<.07)c="#5F8BE0"; if(i===0||j===0)c="#3C69C8"; if(i===15||j===15)c="#14306F"; px(i,j,c);}}},
+    grass:{
+      top:(px,pick)=>{for(let j=0;j<16;j++)for(let i=0;i<16;i++)px(i,j,pick(["#5EA13D","#6AAE46","#559435","#79BC53","#5EA13D","#4E8A31"]));},
+      side:(px,pick,r)=>{const drip=[...Array(16)].map(()=>3+Math.floor(r()*3));
+        for(let j=0;j<16;j++)for(let i=0;i<16;i++){ if(j<drip[i]) px(i,j,pick(["#5EA13D","#6AAE46","#559435","#4E8A31"]));
+          else px(i,j,pick(["#8B5E3C","#7B5234","#966844","#6E492D","#86593A"])); }}},
+    amethyst:{all:(px,pick)=>{for(let j=0;j<16;j++)for(let i=0;i<16;i++){const k=(i+j*2)%7;
+      let c=k<2?pick(["#B48BE6","#C6A2F0"]):k<5?pick(["#8C5AC8","#9665D2","#7F4EBB"]):pick(["#6A3EA6","#5D3394"]); px(i,j,c);}}},
+  };
+  return (type, face, seed=7) => {
+    const s = SPEC[type], key = type + face + seed;
+    if (!cache[key]) cache[key] = make(s.all || (face === "top" ? s.top : s.side), seed + face.length * 31 + type.length * 7);
+    return cache[key];
+  };
+})();
+function cubeHTML(stage, seed, size){
+  const t = BLOCK[stage];
+  const f = n => `<i class="${n}" style="background-image:url(${TEX(t, n === "top" ? "top" : "side", seed)})"></i>`;
+  return `<div class="mc${size ? " fixed" : ""}" ${size ? `style="--size:${size}px"` : ""} aria-hidden="true">${["top","front","left","right","back"].map(f).join("")}</div>`;
+}
+function placeCubes(root = document){
+  root.querySelectorAll("[data-cube]").forEach(el => { el.innerHTML = cubeHTML(el.dataset.cube, 3, +el.dataset.size || 40); el.style.display = "inline-grid"; el.style.width = el.style.height = (+el.dataset.size * 1.5) + "px"; el.style.placeItems = "center"; });
+}
+
+/* 12차시 블록 */
+function showLesson(n){
+  const L = LESSONS[n-1];
+  document.querySelectorAll(".blk").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.n === n)));
+  $("#lesson").innerHTML = `<div class="cubebox">${cubeHTML(L.st, n, 54)}</div>
+    <div class="no">${n}차시 · ${esc(L.stage)}</div>
+    <div class="t">${esc(L.act)}</div>
+    <div class="m">월드: ${esc(L.world)} / K-SEL 연계: ${esc(L.ksel)}</div>
+    <div class="m">${ALT[L.st].length ? "대체·심화 모듈: " + ALT[L.st].map(([id,t]) => `<a href="#${id}" data-open="${id}">${esc(t)}</a>`).join(", ") : "대체·심화 모듈 없음"}</div>`;
+}
+$("#blocks").innerHTML = LESSONS.map(L => `<button type="button" class="blk" data-n="${L.n}" aria-pressed="false" aria-label="${L.n}차시 ${esc(L.stage)}: ${esc(L.act)}">
+  <span class="stage"><span class="lift">${cubeHTML(L.st, L.n)}</span></span><span class="num">${L.n}</span></button>`).join("");
+$("#blocks").addEventListener("click", e => { const b = e.target.closest(".blk"); if (b) showLesson(+b.dataset.n); });
+$("#legend").innerHTML = [["self","자기","금 블록"],["rel","관계","청금석 블록"],["com","공동체","잔디 블록"],["mind","마음건강","자수정 블록"],["open","열기·닫기","돌"]]
+  .map(([k,n,b]) => `<span title="${b}"><i style="background-image:url(${TEX(BLOCK[k], "top", 1)})"></i>${n}</span>`).join("");
+placeCubes();
+showLesson(3);
+
+/* 12차시 표 */
+(function(){
+  const rows = []; let i = 0;
+  while (i < LESSONS.length){
+    const st = LESSONS[i].st; let j = i; while (j < LESSONS.length && LESSONS[j].st === st) j++;
+    const span = j - i;
+    LESSONS.slice(i, j).forEach((L, k) => rows.push(`<tr>${k===0 ? `<td class="stage" rowspan="${span}" style="--c:${STCOLOR[st]}">${esc(L.stage)}</td>` : ""}
+      <td>${L.n}</td><td>${esc(L.act)}</td><td>${esc(L.world)}</td><td>${esc(L.ksel)}</td>
+      ${k===0 ? `<td class="alt" rowspan="${span}">${ALT[st].map(([id,t]) => `<a href="#${id}" data-open="${id}">${esc(t)}</a>`).join("<br>") || "–"}</td>` : ""}</tr>`));
+    i = j;
+  }
+  $("#progTable tbody").innerHTML = rows.join("");
+})();
+
+$("#mapBody").innerHTML = MAPPING.map(r => `<tr>${r.map((c,i) => i===0 ? `<td><b>${esc(c)}</b></td>` : `<td>${esc(c)}</td>`).join("")}</tr>`).join("");
+
+$("#commonList").innerHTML = COMMON.map(([n,t,d,f]) => `<div class="tile sheet"><span class="n">공통 활동지 ${n}</span><h3>${esc(t)}</h3><p class="muted" style="font-size:.9rem">${esc(d)}</p>
+  <div class="acts"><a class="btn" href="${view(f+".pdf")}" target="_blank" rel="noopener">보기</a><a class="btn" href="${dl(f+".pdf")}">PDF 받기</a><a class="btn" href="${dl(f+".docx")}">워드 받기</a></div></div>`).join("");
+
+/* 산출물 목록: 정렬·거르기 */
+const state = {sort:"grade", grade:"", area:"", kind:""};
+function chips(el, key, opts){
+  $(el).innerHTML = opts.map(([v,label,c]) => `<button type="button" class="chip" data-k="${key}" data-v="${v}" aria-pressed="${state[key]===v}">${c ? `<span class="dot" style="--c:${c}"></span>` : ""}${esc(label)}</button> `).join("");
+}
+function drawChips(){
+  chips("#sortChips","sort",[["grade","대상 학년순"],["name","자료 이름순"]]);
+  chips("#gradeChips","grade",[["","전체"], ...GRADES.map(g => [g,g])]);
+  chips("#areaChips","area",[["","전체"], ...Object.entries(AREA).map(([k,a]) => [k,a.n,a.c])]);
+  chips("#kindChips","kind",[["","전체"], ...Object.entries(KINDS)]);
+}
+document.querySelector(".tools").addEventListener("click", e => {
+  const c = e.target.closest(".chip"); if (!c) return;
+  state[c.dataset.k] = c.dataset.v; drawChips(); drawGrid();
+});
+function drawGrid(){
+  let list = MEMBERS.filter(m => (!state.grade || m.grades.includes(state.grade)) && (!state.area || m.areas.includes(state.area)) && (!state.kind || m.kind === state.kind));
+  list.sort(state.sort === "name" ? (a,b) => a.title.localeCompare(b.title,"ko") : (a,b) => a.no - b.no);
+  $("#count").textContent = `${list.length}개 / 전체 ${MEMBERS.length}개`;
+  $("#grid").innerHTML = list.length ? list.map(m => `
+    <button type="button" class="card${m.id === "m07" ? " wide" : ""}" id="${m.id}" data-open="${m.id}" aria-label="${esc(m.title)} 자세히 보기">
+      <div class="shot" style="background-image:url(img/${m.id}_${m.cover||1}.jpg)"><span class="no">${memNo(m)}</span></div>
+      <div class="bar">${m.areas.map(a => `<i style="--c:${AREA[a].c}" title="${AREA[a].n}"></i>`).join("")}</div>
+      <div class="body">
+        ${m.id === "m07" ? `<p class="feat">12차시 통합 프로그램을 관통하는 월드</p>` : ""}<h3>${esc(m.title)}</h3>
+        <p class="sub">${esc(m.target)} · ${esc(m.run)}</p>
+        <div class="meta"><span class="tag kind">${KINDS[m.kind]}</span>${m.areas.map(a => `<span class="tag">${AREA[a].n}</span>`).join("")}</div>
+        <p class="files">${m.files.map(f => extOf(f[0])[1]).filter((v,i,s) => s.indexOf(v)===i).join(", ")} · 파일 ${m.files.length}개</p>
+      </div>
+    </button>`).join("") : `<div class="empty">조건에 맞는 자료가 없어요. 위에서 '전체'를 눌러 조건을 풀어 보세요.</div>`;
+}
+drawChips(); drawGrid();
+$("#rootLink").href = folder("root");
+
+/* 상세 보기 */
+const dlg = $("#dlg");
+function openMember(id){
+  const m = MEMBERS.find(x => x.id === id); if (!m) return;
+  $("#dlgWho").textContent = `${memNo(m)} · ${KINDS[m.kind]}`;
+  $("#dlgTitle").textContent = m.title + (m.en ? ` (${m.en})` : "");
+  $("#dlgBody").innerHTML = `
+    <div class="shots">${m.shots.map((cap,i) => `<figure><img src="img/${m.id}_${i+1}.jpg" alt="${esc(m.title)} – ${esc(cap)}" loading="lazy"><figcaption>${esc(cap)}</figcaption></figure>`).join("")}</div>
+    <table class="info">
+      <tr><th>대상</th><td>${esc(m.target)}</td></tr>
+      <tr><th>운영</th><td>${esc(m.run)}</td></tr>
+      <tr><th>K-SEL 역량</th><td>${esc(m.comp)}</td></tr>
+      <tr><th>학습 목표</th><td>${esc(m.goal)}</td></tr>
+      <tr><th>활동 흐름</th><td><ol class="flow">${m.flow.map(f => `<li>${esc(f)}</li>`).join("")}</ol></td></tr>
+    </table>
+    ${m.note ? `<p class="note">${esc(m.note)}</p>` : ""}
+    <div class="dl"><h4>내려받기</h4><ul>${m.files.map(([f,label,b]) => { const [cls,nm] = extOf(f);
+      return `<li><span class="ext ${cls}">${nm}</span><span class="nm">${esc(label)}</span><span class="sz">${size(b)}</span>${canView(f) ? `<a class="btn" href="${view(f)}" target="_blank" rel="noopener">보기</a>` : ""}<a class="btn" href="${dl(f)}">받기</a></li>`; }).join("")}</ul>
+      <p class="muted" style="font-size:.88rem;margin-top:10px">파일은 구글 드라이브에 있습니다. <a href="${folder(m.id)}" target="_blank" rel="noopener">이 회원의 드라이브 폴더 열기</a></p></div>`;
+  if (!dlg.open) dlg.showModal();
+  $("#dlgBody").scrollTop = 0; dlg.scrollTop = 0;
+}
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-open]"); if (!t) return;
+  e.preventDefault(); openMember(t.dataset.open);
+});
+$("#dlgClose").addEventListener("click", () => dlg.close());
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+if (location.hash && /^#m\d\d$/.test(location.hash)) openMember(location.hash.slice(1));
+</script>
+</body>
+</html>
