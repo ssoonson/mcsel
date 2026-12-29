@@ -324,7 +324,7 @@ footer p+p{margin-top:6px}
   <section id="guide">
     <div class="wrap">
       <div class="sec-head">
-        <h2>이용 안내</h2>
+        <h2>이용 안내</h2><p>수업 전 교사와 학생의 Minecraft Education 버전을 맞추고, 복사한 월드에서 모둠 접속을 시험하세요. 작품마다 대상과 운영 방식이 다릅니다. 상세 화면에서 자료 폴더를 열고 필요한 파일을 선택해 내려받으세요.</p>
         <p>Minecraft Education이 설치된 컴퓨터와 학교 계정이 필요합니다.</p>
       </div>
       <div class="bento guide">
@@ -683,7 +683,7 @@ function openMember(id){
       <tr><th>활동 흐름</th><td><ol class="flow">${m.flow.map(f => `<li>${esc(f)}</li>`).join("")}</ol></td></tr>
     </table>
     ${m.note ? `<p class="note">${esc(m.note)}</p>` : ""}
-    <div class="dl"><h4>내려받기</h4><ul>${m.files.map(([f,label,b]) => { const [cls,nm] = extOf(f);
+    <div class="dl"><h4>내려받기</h4><p><a class="btn" href="${folder(m.id)}" target="_blank" rel="noopener">이 수업 자료 한꺼번에 받기</a> · 폴더에서 파일을 선택한 뒤 다운로드하세요.</p><ul>${m.files.map(([f,label,b]) => { const [cls,nm] = extOf(f);
       return `<li><span class="ext ${cls}">${nm}</span><span class="nm">${esc(label)}</span><span class="sz">${size(b)}</span>${canView(f) ? `<a class="btn" href="${view(f)}" target="_blank" rel="noopener">보기</a>` : ""}<a class="btn" href="${dl(f)}">받기</a></li>`; }).join("")}</ul>
       <p class="muted" style="font-size:.88rem;margin-top:10px">파일은 구글 드라이브에 있습니다. <a href="${folder(m.id)}" target="_blank" rel="noopener">이 회원의 드라이브 폴더 열기</a></p></div>`;
   if (!dlg.open) dlg.showModal();
